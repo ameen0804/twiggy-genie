@@ -469,3 +469,26 @@ The backend independently enforces dietary, allergen, and high-value order confi
 
 Twiggy Genie — AccioJob India AI Open 2026, Round 2
 
+## Evaluation Results
+
+Twiggy Genie includes an evaluation runner that tests sample food-ordering intents and checks task completion and safety behavior.
+
+### Latest Evaluation
+
+- Total test intents: 25
+- Passed: 19
+- Pass rate: 76%
+- Errors: 6
+
+The six errors were caused by Gemini API free-tier rate limits (HTTP 429: RESOURCE_EXHAUSTED), rather than confirmed application logic failures.
+
+### Evaluation Coverage
+
+- Restaurant and menu discovery
+- Dietary preference and allergen constraints
+- Cart and order operations
+- Clarification behavior
+- High-value order confirmation
+- Explicit approval before order placement
+
+The evaluation results are subject to external AI API availability and rate limits.
