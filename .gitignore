@@ -1,0 +1,7 @@
+.env
+data/twiggy.db
+data/twiggy.db-shm
+data/twiggy.db-wal
+node_modules/
+dist/
+.env.*

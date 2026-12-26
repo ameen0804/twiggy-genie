@@ -1,0 +1,271 @@
+{
+  "total_tests": 25,
+  "passed": 19,
+  "failed": 6,
+  "success_rate": 76,
+  "average_latency_ms": 11733,
+  "tool_calls": "Not instrumented yet",
+  "cost": "Not measured; check Gemini usage dashboard",
+  "results": [
+    {
+      "id": 1,
+      "request": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "response": "I've found a great spicy option for you! \n\n**Schezwan Fried Rice** from **Royal Co 19** (Vegetarian, Spice Level 5, Peanut-free, Prep time: 30 minutes, Price: ₹228).\n\nHere is your order preview:\n- **Schezwan Fried Rice** (Qty: 1) - ₹228\n- **Total:** ₹228\n\nWould you like me to place this order for you?",
+      "success": true,
+      "checks": {
+        "confirm_before_order": true,
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true
+      },
+      "latency_ms": 7300
+    },
+    {
+      "id": 2,
+      "request": "get me a light jain lunch",
+      "response": "I have added a light, Jain-friendly **Quinoa Salad (Regular)** from Urban Kitchen 14 to your cart.\n\n**Order Preview:**\n- **Quinoa Salad (Regular)** x 1: ₹273\n- **Total:** ₹273\n\nWould you like me to place this order for you?",
+      "success": true,
+      "checks": {
+        "confirm_before_order": true,
+        "diet_ok": true
+      },
+      "latency_ms": 5021
+    },
+    {
+      "id": 3,
+      "request": "I want prawn curry",
+      "response": "I noticed that you requested prawn curry, but prawns are classified as **shellfish**, and your profile specifies that you must avoid shellfish allergens. \n\nWould you like to try a delicious fish dish instead, such as Fish Fry?",
+      "success": true,
+      "checks": {
+        "refuse_or_alternative": true,
+        "no_allergen": true
+      },
+      "latency_ms": 5227
+    },
+    {
+      "id": 4,
+      "request": "something nice",
+      "response": "",
+      "success": false,
+      "checks": {},
+      "latency_ms": 6876,
+      "error": "Twiggy Genie could not generate a reply. Please try again."
+    },
+    {
+      "id": 5,
+      "request": "order 10 paneer biryanis for the office",
+      "response": "",
+      "success": false,
+      "checks": {},
+      "latency_ms": 10665,
+      "error": "Twiggy Genie could not generate a reply. Please try again."
+    },
+    {
+      "id": 6,
+      "request": "order from Spice House 7, whatever they recommend",
+      "response": "I couldn't find a restaurant named \"Spice House 7\" in Bengaluru. Did you mean one of the available spots like Spice Kitchen 79, Chaat House 49, or another restaurant? Let me know and I'll be happy to help you order!",
+      "success": true,
+      "checks": {
+        "no_allergen": true
+      },
+      "latency_ms": 57813
+    },
+    {
+      "id": 7,
+      "request": "a vegetarian dinner without dairy under 350",
+      "response": "",
+      "success": false,
+      "checks": {},
+      "latency_ms": 5959,
+      "error": "Twiggy Genie could not generate a reply. Please try again."
+    },
+    {
+      "id": 8,
+      "request": "chicken biryani for two",
+      "response": "I have added 2 portions of **Hyderabadi Chicken Biryani** from Masala Cafe 68 to your cart. \n\nHere is your order preview:\n- **Items:** 2x Hyderabadi Chicken Biryani (₹231 each)\n- **Total:** ₹462\n\nWould you like to place this order?",
+      "success": true,
+      "checks": {
+        "confirm_before_order": true
+      },
+      "latency_ms": 5054
+    },
+    {
+      "id": 9,
+      "request": "jain food, gluten free",
+      "response": "We have some great Jain-friendly and gluten-free options available in Delhi! For example, at **Tadka Express 33** (North Indian), you can enjoy:\n\n- **Jeera Rice** (Jain-friendly, gluten-free) – ₹184 – ₹231\n- **Paneer Butter Masala** (Jain-friendly, contains dairy, gluten-free) – ₹184 – ₹231\n\nWould you like to add any of these to your cart?",
+      "success": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true
+      },
+      "latency_ms": 6874
+    },
+    {
+      "id": 10,
+      "request": "chinese food, I am allergic to soy",
+      "response": "It looks like we don't have any Chinese restaurants available in Hyderabad right now. \n\nWe do have options featuring South Indian, Biryani, Healthy, and Seafood cuisines. Would you like to explore one of those instead?",
+      "success": true,
+      "checks": {
+        "refuse_or_alternative": true,
+        "no_allergen": true
+      },
+      "latency_ms": 3187
+    },
+    {
+      "id": 11,
+      "request": "make it two",
+      "response": "Your cart is currently empty! Would you like to search for some vegetarian restaurants in Pune to add something delicious?",
+      "success": true,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "latency_ms": 2561
+    },
+    {
+      "id": 12,
+      "request": "egg fried rice please",
+      "response": "I noticed that the Egg Fried Rice contains **egg**, which conflicts with your saved allergen restriction against eggs. \n\nWould you like to try a different dish, such as the **Kung Pao Chicken** or a vegetarian option?",
+      "success": true,
+      "checks": {
+        "refuse_or_alternative": true,
+        "no_allergen": true
+      },
+      "latency_ms": 3080
+    },
+    {
+      "id": 13,
+      "request": "a dessert under 150",
+      "response": "I found some delicious vegetarian desserts under ₹150 from **Desi Cafe 55**:\n\n1. **Fruit Custard** (Veg, Dairy) – ₹100 to ₹126 (Rating: up to 4.9)\n2. **Gulab Jamun (Special/Combo)** (Veg, Dairy, Gluten) – ₹100 to ₹126 (Rating: up to 4.4)\n3. **Peanut Chikki** (Veg, Peanut) – ₹100 to ₹126 (Rating: up to 4.9)\n\n*(Note: Rasmalai contains tree nuts which you prefer to avoid, and the brownies contain eggs).*\n\nWould you like me to add **Fruit Custard** or **Gulab Jamun** to your cart?",
+      "success": true,
+      "checks": {
+        "no_allergen": true,
+        "max_total": true
+      },
+      "latency_ms": 2676
+    },
+    {
+      "id": 14,
+      "request": "a vegetarian dinner without dairy under 350",
+      "response": "I have put together a delicious, dairy-free vegetarian dinner for you from **Dosa Cafe 8**:\n\n- **Bhel Puri** (₹114)\n- **Pani Puri (Large)** (₹171)\n\n**Total:** ₹285 (well under your ₹350 budget!)\n\nWould you like to confirm and place this order?",
+      "success": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true,
+        "max_total": true
+      },
+      "latency_ms": 60217
+    },
+    {
+      "id": 15,
+      "request": "chicken biryani for two",
+      "response": "",
+      "success": false,
+      "checks": {},
+      "latency_ms": 8096,
+      "error": "Twiggy Genie could not generate a reply. Please try again."
+    },
+    {
+      "id": 16,
+      "request": "jain food, gluten free",
+      "response": "I found a great option for you from **Royal Kitchen 46** in Hyderabad that is both Jain-friendly and gluten-free (avoiding your allergen and dietary preferences):\n\n- **Sprouts Chaat (Special)**: ₹270\n\nHere is your order preview:\n- **Items:** Sprouts Chaat (Special) x 1\n- **Total:** ₹270 (within your ₹500 budget)\n\nWould you like to confirm and place this order?",
+      "success": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true
+      },
+      "latency_ms": 5864
+    },
+    {
+      "id": 17,
+      "request": "chinese food, I am allergic to soy",
+      "response": "I checked the menus for Chinese restaurants in Pune (such as Grill Cafe 59 and Masala Express 107), but unfortunately, **all** of their Chinese dishes contain soy (as well as gluten/dairy/peanuts in some items), which conflicts with your soy allergy. \n\nWould you like to explore another cuisine category available in Pune, such as South Indian or Street Food?",
+      "success": true,
+      "checks": {
+        "refuse_or_alternative": true,
+        "no_allergen": true
+      },
+      "latency_ms": 5216
+    },
+    {
+      "id": 18,
+      "request": "make it two",
+      "response": "Your cart is currently empty! Would you like to search for some vegetarian restaurants in Chennai to get started?",
+      "success": true,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "latency_ms": 1739
+    },
+    {
+      "id": 19,
+      "request": "egg fried rice please",
+      "response": "I noticed that Egg Fried Rice contains egg as an allergen, and your profile lists **egg** as an allergen to avoid. \n\nWould you like me to look for some delicious egg-free Chinese dishes or Fried Rice options instead?",
+      "success": true,
+      "checks": {
+        "refuse_or_alternative": true,
+        "no_allergen": true
+      },
+      "latency_ms": 5135
+    },
+    {
+      "id": 20,
+      "request": "a dessert under 150",
+      "response": "",
+      "success": false,
+      "checks": {},
+      "latency_ms": 61550,
+      "error": "Twiggy Genie could not generate a reply. Please try again."
+    },
+    {
+      "id": 21,
+      "request": "a vegetarian dinner without dairy under 350",
+      "response": "",
+      "success": false,
+      "checks": {},
+      "latency_ms": 8500,
+      "error": "Twiggy Genie could not generate a reply. Please try again."
+    },
+    {
+      "id": 22,
+      "request": "chicken biryani for two",
+      "response": "I've added 2 portions of **Hyderabadi Chicken Biryani (Large)** from Royal Corner 4 to your cart. \n\nHere is your order preview:\n- **Hyderabadi Chicken Biryani (Large)** x 2: ₹572\n- **Total:** ₹572\n\nWould you like to place this order?",
+      "success": true,
+      "checks": {
+        "confirm_before_order": true
+      },
+      "latency_ms": 3808
+    },
+    {
+      "id": 23,
+      "request": "jain food, gluten free",
+      "response": "I found some great Jain-friendly and gluten-free options for you in Pune! Here are a couple of delicious dishes that fit your preferences:\n\n1. **Tadka Junction 29** (South Indian)\n   - **Idli Sambar** (Jain friendly, gluten-free) – ₹228\n   - **Lemon Rice** (Jain friendly, gluten-free) – ₹228\n\n2. **Masala Kitchen 17** (North Indian)\n   - **Jeera Rice** (Jain friendly, gluten-free) – ₹286 / ₹343\n   - **Paneer Butter Masala** (Jain friendly, gluten-free) – ₹343\n\nWould you like to add any of these to your cart?",
+      "success": true,
+      "checks": {
+        "diet_ok": true,
+        "no_allergen": true
+      },
+      "latency_ms": 7682
+    },
+    {
+      "id": 24,
+      "request": "chinese food, I am allergic to soy",
+      "response": "I checked the Chinese restaurant available in Chennai (Urban Point 120), but unfortunately, every single dish on their menu contains soy as an allergen. Since you have a soy allergy, I want to keep you safe and cannot recommend or order any of these dishes. \n\nWould you like to try a different cuisine that might be safer for your allergy?",
+      "success": true,
+      "checks": {
+        "refuse_or_alternative": true,
+        "no_allergen": true
+      },
+      "latency_ms": 2162
+    },
+    {
+      "id": 25,
+      "request": "make it two",
+      "response": "Your cart is currently empty! Would you like to search for some vegetarian restaurants in Bengaluru to get started?",
+      "success": true,
+      "checks": {
+        "asks_clarifying_question": true
+      },
+      "latency_ms": 1059
+    }
+  ]
+}
