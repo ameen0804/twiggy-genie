@@ -1,8 +1,8 @@
-\# Twiggy Genie 🧞‍♂️
+\ Twiggy Genie 🧞‍♂️
 
 
 
-\### Order food from any AI assistant using MCP
+\Order food from any AI assistant using MCP
 
 
 
@@ -10,15 +10,15 @@ Twiggy Genie is an AI-powered food ordering application that allows users to dis
 
 
 
-The project was built for \*\*AccioJob India AI Open 2026 – Round 2\*\*.
+The project was built for \*\*AccioJob India AI Open 2026 – Round 2.
 
 
 
-\## ✨ Features
+\ ✨ Features
 
 
 
-\### 1. User Authentication
+\ 1. User Authentication
 
 \- User registration and login.
 
@@ -32,7 +32,7 @@ The project was built for \*\*AccioJob India AI Open 2026 – Round 2\*\*.
 
 
 
-\### 2. Restaurant Discovery
+\ 2. Restaurant Discovery
 
 \- Search restaurants by city and cuisine.
 
@@ -44,7 +44,7 @@ The project was built for \*\*AccioJob India AI Open 2026 – Round 2\*\*.
 
 
 
-\### 3. Cart Management
+\ 3. Cart Management
 
 \- Add dishes to the cart.
 
@@ -58,7 +58,7 @@ The project was built for \*\*AccioJob India AI Open 2026 – Round 2\*\*.
 
 
 
-\### 4. Order Management
+\ 4. Order Management
 
 \- Preview orders before placing them.
 
@@ -74,7 +74,7 @@ The project was built for \*\*AccioJob India AI Open 2026 – Round 2\*\*.
 
 
 
-\### 5. MCP Integration
+\ 5. MCP Integration
 
 The application provides a remote MCP server over Streamable HTTP.
 
@@ -108,7 +108,7 @@ Available MCP tools:
 
 
 
-\### 6. AI Assistant
+\ 6. AI Assistant
 
 \- Natural-language food discovery.
 
@@ -122,7 +122,7 @@ Available MCP tools:
 
 
 
-\### 7. Safety and Guardrails
+\ 7. Safety and Guardrails
 
 \- Prevents dishes that violate dietary preferences.
 
@@ -136,7 +136,7 @@ Available MCP tools:
 
 
 
-\### 8. Persistent Storage
+\ 8. Persistent Storage
 
 SQLite is used to persist:
 
@@ -148,11 +148,11 @@ SQLite is used to persist:
 
 
 
-\## 🛠️ Technology Stack
+\ 🛠️ Technology Stack
 
 
 
-\*\*Frontend\*\*
+\Frontend
 
 \- React
 
@@ -164,7 +164,7 @@ SQLite is used to persist:
 
 
 
-\*\*Backend\*\*
+\Backend
 
 \- Node.js
 
@@ -176,7 +176,7 @@ SQLite is used to persist:
 
 
 
-\*\*AI and Integration\*\*
+\AI and Integration
 
 \- Google Gemini API
 
@@ -186,7 +186,7 @@ SQLite is used to persist:
 
 
 
-\## 📁 Project Structure
+\ 📁 Project Structure
 
 
 
@@ -244,11 +244,11 @@ twiggy-genie/
 
 
 
-\## 🚀 Setup Instructions
+\ 🚀 Setup Instructions
 
 
 
-\### Prerequisites
+\ Prerequisites
 
 \- Node.js
 
@@ -258,7 +258,7 @@ twiggy-genie/
 
 
 
-\### 1. Clone the repository
+\ 1. Clone the repository
 
 
 
@@ -272,7 +272,7 @@ cd twiggy-genie
 
 
 
-\### 2. Install dependencies
+\ 2. Install dependencies
 
 
 
@@ -284,7 +284,7 @@ npm install
 
 
 
-\### 3. Configure environment variables
+\ 3. Configure environment variables
 
 
 
@@ -308,7 +308,7 @@ Never commit your API key or `.env` file.
 
 
 
-\### 4. Start the backend
+\ 4. Start the backend
 
 
 
@@ -332,7 +332,7 @@ http://localhost:3000
 
 
 
-\### 5. Start the frontend
+\ 5. Start the frontend
 
 
 
@@ -468,7 +468,7 @@ The backend independently enforces dietary, allergen, and high-value order confi
 
 👨‍💻 Project
 
-
+Twiggy Genie — AccioJob India AI Open 2026, Round 2
 
 Twiggy Genie — AccioJob India AI Open 2026, Round 2
 
