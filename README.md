@@ -1,8 +1,8 @@
-\ Twiggy Genie 🧞‍♂️
+Twiggy Genie 🧞‍♂️
 
 
 
-\Order food from any AI assistant using MCP
+Order food from any AI assistant using MCP
 
 
 
@@ -10,71 +10,70 @@ Twiggy Genie is an AI-powered food ordering application that allows users to dis
 
 
 
-The project was built for \*\*AccioJob India AI Open 2026 – Round 2.
+The project was built for AccioJob India AI Open 2026 – Round 2.
 
 
 
-\ ✨ Features
+✨ Features
 
 
 
-\ 1. User Authentication
+ 1. User Authentication
 
-\- User registration and login.
+- User registration and login.
 
-\- Individual user profiles.
+- Individual user profiles.
 
-\- Dietary preferences and allergen restrictions.
+- Dietary preferences and allergen restrictions.
 
-\- Secure password hashing.
+- Secure password hashing.
 
-\- Bearer-token authentication.
-
-
-
-\ 2. Restaurant Discovery
-
-\- Search restaurants by city and cuisine.
-
-\- View restaurant ratings and details.
-
-\- Browse restaurant menus.
-
-\- Filter and respect dietary requirements.
+- Bearer-token authentication.
 
 
 
-\ 3. Cart Management
+2. Restaurant Discovery
 
-\- Add dishes to the cart.
+- Search restaurants by city and cuisine.
 
-\- Increase or decrease quantities.
+- View restaurant ratings and details.
 
-\- Remove dishes.
+- Browse restaurant menus.
 
-\- View item prices and subtotals.
-
-\- Persistent user-specific carts.
+- Filter and respect dietary requirements.
 
 
 
-\ 4. Order Management
+3. Cart Management
 
-\- Preview orders before placing them.
+- Add dishes to the cart.
 
-\- Require user confirmation before purchase.
+- Increase or decrease quantities.
 
-\- Additional approval for orders exceeding INR 2,000.
+- Remove dishes.
 
-\- Track order status.
+- View item prices and subtotals.
 
-\- View order history.
-
-\- Cancel eligible orders.
+- Persistent user-specific carts.
 
 
 
-\ 5. MCP Integration
+ 4. Order Management
+
+- Preview orders before placing them.
+
+- Require user confirmation before purchase.
+
+- Additional approval for orders exceeding INR 2,000.
+
+- Track order status.
+
+- View order history.
+
+- Cancel eligible orders.
+
+
+5. MCP Integration
 
 The application provides a remote MCP server over Streamable HTTP.
 
@@ -84,109 +83,108 @@ Available MCP tools:
 
 
 
-\- `search\_restaurants`
+- `search\_restaurants`
 
-\- `get\_menu`
+- `get\_menu`
 
-\- `add\_to\_cart`
+- `add\_to\_cart`
 
-\- `view\_cart`
+- `view\_cart`
 
-\- `update\_cart\_item`
+- `update\_cart\_item`
 
-\- `remove\_from\_cart`
+- `remove\_from\_cart`
 
-\- `preview\_order`
+- `preview\_order`
 
-\- `confirm\_high\_value\_order`
+- `confirm\_high\_value\_order`
 
-\- `place\_order`
+- `place\_order`
 
-\- `track\_order`
+- `track\_order`
 
-\- `cancel\_order`
-
-
-
-\ 6. AI Assistant
-
-\- Natural-language food discovery.
-
-\- Gemini-powered conversational assistance.
-
-\- MCP tool integration.
-
-\- Multi-turn conversations.
-
-\- Cart assistance and order guidance.
+- `cancel\_order`
 
 
 
-\ 7. Safety and Guardrails
+ 6. AI Assistant
 
-\- Prevents dishes that violate dietary preferences.
+- Natural-language food discovery.
 
-\- Blocks dishes containing declared allergens.
+- Gemini-powered conversational assistance.
 
-\- Requires confirmation before placing orders.
+- MCP tool integration.
 
-\- Requires additional approval above INR 2,000.
+- Multi-turn conversations.
 
-\- Treats restaurant descriptions as untrusted data.
+- Cart assistance and order guidance.
 
 
 
-\ 8. Persistent Storage
+ 7. Safety and Guardrails
+
+- Prevents dishes that violate dietary preferences.
+
+- Blocks dishes containing declared allergens.
+
+- Requires confirmation before placing orders.
+
+- Requires additional approval above INR 2,000.
+
+- Treats restaurant descriptions as untrusted data.
+
+
+8. Persistent Storage
 
 SQLite is used to persist:
 
-\- User accounts and profiles.
+- User accounts and profiles.
 
-\- Shopping carts.
+- Shopping carts.
 
-\- Orders and order statuses.
-
-
-
-\ 🛠️ Technology Stack
+- Orders and order statuses
 
 
 
-\Frontend
-
-\- React
-
-\- TypeScript
-
-\- Vite
-
-\- CSS
+🛠️ Technology Stack
 
 
 
-\Backend
+Frontend
 
-\- Node.js
+- React
 
-\- Express
+- TypeScript
 
-\- TypeScript
+- Vite
 
-\- SQLite
-
-
-
-\AI and Integration
-
-\- Google Gemini API
-
-\- Model Context Protocol (MCP)
-
-\- MCP TypeScript SDK
+- CSS
 
 
 
-\ 📁 Project Structure
+Backend
+
+- Node.js
+
+- Express
+
+- TypeScript
+
+- SQLite
+
+
+
+AI and Integration
+
+- Google Gemini API
+
+- Model Context Protocol (MCP)
+
+- MCP TypeScript SDK
+
+
+
+📁 Project Structure
 
 
 
@@ -244,21 +242,21 @@ twiggy-genie/
 
 
 
-\ 🚀 Setup Instructions
+🚀 Setup Instructions
 
 
 
-\ Prerequisites
+ Prerequisites
 
-\- Node.js
+- Node.js
 
-\- npm
+- npm
 
-\- Google Gemini API key
+- Google Gemini API key
 
 
 
-\ 1. Clone the repository
+1. Clone the repository
 
 
 
@@ -272,7 +270,7 @@ cd twiggy-genie
 
 
 
-\ 2. Install dependencies
+2. Install dependencies
 
 
 
@@ -284,7 +282,7 @@ npm install
 
 
 
-\ 3. Configure environment variables
+3. Configure environment variables
 
 
 
@@ -308,7 +306,7 @@ Never commit your API key or `.env` file.
 
 
 
-\ 4. Start the backend
+ 4. Start the backend
 
 
 
@@ -332,7 +330,7 @@ http://localhost:3000
 
 
 
-\ 5. Start the frontend
+ 5. Start the frontend
 
 
 
@@ -414,15 +412,15 @@ The initial evaluation covers 25 sample user intents.
 
 Latest recorded evaluation:
 
-\- Total intents: 25
+- Total intents: 25
 
-\- Passed: 19
+- Passed: 19
 
-\- Failed: 6
+- Failed: 6
 
-\- Success rate: 76%
+- Success rate: 76%
 
-\- Average response latency: approximately 11.7 seconds
+- Average response latency: approximately 11.7 seconds
 
 
 
@@ -454,21 +452,20 @@ The backend independently enforces dietary, allergen, and high-value order confi
 
 
 
-\- More robust evaluation and automated regression testing.
+- More robust evaluation and automated regression testing.
 
-\- Improved handling of ambiguous food requests.
+- Improved handling of ambiguous food requests.
 
-\- More detailed MCP tool-call analytics.
+- More detailed MCP tool-call analytics.
 
-\- Streaming responses and live delivery updates.
+- Streaming responses and live delivery updates.
 
-\- Voice-based and multilingual food ordering.
+- Voice-based and multilingual food ordering.
 
 
 
 👨‍💻 Project
 
-Twiggy Genie — AccioJob India AI Open 2026, Round 2
 
 Twiggy Genie — AccioJob India AI Open 2026, Round 2
 
