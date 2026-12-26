@@ -65,7 +65,7 @@ type Preview = {
   requires_extra_confirmation: boolean;
 };
 
-const API = "";
+const API = import.meta.env.VITE_API_URL || "";
 
 export default function App() {
   const [messages, setMessages] = useState<Message[]>([
